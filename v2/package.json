@@ -1,0 +1,23 @@
+{
+  "name": "leano-v2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc && node build.mjs",
+    "dev": "vite",
+    "preview": "vite preview",
+    "review": "npm run build && node review.mjs",
+    "test": "npm run build && node test.mjs"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "vite": "8.4.0",
+    "typescript": "5.8.3",
+    "playwright": "1.64.0"
+  }
+}

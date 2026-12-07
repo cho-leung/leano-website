@@ -1,0 +1,87 @@
+{
+  "en": {
+    "label": "Independent procurement",
+    "title": "A second source for your next project.",
+    "lead": "Send a part number, a bill of materials or a specification. Leano researches suppliers, checks the details and prepares a quotation for your review.",
+    "services": "How we can help",
+    "work": "Inside two ICT requests",
+    "process": "From brief to quotation",
+    "preview": "Review only · Nothing will be sent",
+    "items": {
+      "supplier": "Supplier research",
+      "product": "Product sourcing",
+      "spec": "Exact specification checks",
+      "route": "Alternative supply routes",
+      "quote": "Quotation preparation",
+      "coordination": "Procurement coordination"
+    }
+  },
+  "zh": {
+    "label": "独立采购服务",
+    "title": "为项目多找一条采购路径",
+    "lead": "提供料号、物料清单或规格要求。Leano 帮你寻找供应商、逐项核对，并整理报价供你评估。",
+    "services": "我们能协助什么",
+    "work": "两份 ICT 询价中的核对工作",
+    "process": "从需求到报价",
+    "preview": "仅供审阅，不会发送",
+    "items": {
+      "supplier": "供应商调研",
+      "product": "产品寻源",
+      "spec": "精确规格核对",
+      "route": "备选供应路径调研",
+      "quote": "报价准备",
+      "coordination": "采购协调"
+    }
+  },
+  "fr": {
+    "label": "Achats indépendants",
+    "title": "Une autre source pour votre prochain projet.",
+    "lead": "Confiez à Leano une référence, une nomenclature ou un cahier des charges. Nous recherchons des fournisseurs, vérifions les détails et préparons un devis.",
+    "services": "Nos services",
+    "work": "Deux demandes informatiques",
+    "process": "De la demande au devis",
+    "preview": "Aperçu uniquement · Aucun envoi",
+    "items": {
+      "supplier": "Recherche de fournisseurs",
+      "product": "Recherche de produits",
+      "spec": "Vérification des spécifications",
+      "route": "Étude des circuits alternatifs",
+      "quote": "Préparation de devis",
+      "coordination": "Coordination des achats"
+    }
+  },
+  "ru": {
+    "label": "Независимая поддержка закупок",
+    "title": "Ещё один источник поставок для вашего проекта",
+    "lead": "Пришлите артикул, перечень материалов или спецификацию. Leano найдёт возможных поставщиков, сверит детали и подготовит предложение для оценки.",
+    "services": "Наши услуги",
+    "work": "Два запроса в сфере ИКТ",
+    "process": "От запроса до предложения",
+    "preview": "Предпросмотр · Отправка отключена",
+    "items": {
+      "supplier": "Поиск поставщиков",
+      "product": "Подбор продукции",
+      "spec": "Сверка спецификаций",
+      "route": "Поиск других путей поставки",
+      "quote": "Подготовка предложения",
+      "coordination": "Координация закупок"
+    }
+  },
+  "es": {
+    "label": "Compras independientes",
+    "title": "Otra fuente de suministro para tu próximo proyecto.",
+    "lead": "Envía una referencia, una lista de materiales o una especificación. Leano busca proveedores, verifica los detalles y prepara una cotización para tu revisión.",
+    "services": "Cómo te ayudamos",
+    "work": "Dos solicitudes de TIC",
+    "process": "De la solicitud a la cotización",
+    "preview": "Vista previa · No se enviará nada",
+    "items": {
+      "supplier": "Búsqueda de proveedores",
+      "product": "Búsqueda de productos",
+      "spec": "Verificación de especificaciones",
+      "route": "Vías de suministro alternativas",
+      "quote": "Preparación de cotizaciones",
+      "coordination": "Coordinación de compras"
+    }
+  }
+}

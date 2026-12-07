@@ -1,0 +1,29 @@
+name: Leano V2 review
+on:
+  pull_request:
+    paths: ['v2/**', '.github/workflows/leano-v2.yml']
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: v2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: node --test ../tests/backend.test.cjs
+      - run: npm test
+      - run: node review.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: leano-review
+          path: v2/review/
